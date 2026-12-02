@@ -1,0 +1,7 @@
+{
+  "name": "vertexlearn-ai-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"", "dev:api": "npm --prefix backend run dev", "dev:web": "npm --prefix frontend run dev", "build": "npm --prefix frontend run build", "start": "npm --prefix backend start"},
+  "devDependencies": {"concurrently": "^9.1.2"}
+}
